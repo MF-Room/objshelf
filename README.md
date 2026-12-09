@@ -54,6 +54,10 @@ rounds of 250 ms, then prints the objects, `usage`, `wear` and the time each obj
   the tasks and a `std::sync::Mutex` for the lock: `cargo run --example std_fs --features fs [dir]`. Run it
   again and the boot count goes up.
 
+In use: [mseq_rt](https://github.com/MF-Room/mseq_rt) apps keep their data in objshelf, on the MSeq board and on
+the desktop, and [mseq_link](https://github.com/MF-Room/mseq_link) writes such a store from a PC, through the
+board's USB-C port.
+
 ## API
 
 In a task, `mem` is `&mut cx.shared.mem`. In `init`, before the memory is shared, it is `&mut mem` on the
