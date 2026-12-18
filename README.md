@@ -1,4 +1,4 @@
-# objshelf
+# ObjShelf
 
 [![crates.io](https://img.shields.io/crates/v/objshelf.svg)](https://crates.io/crates/objshelf)
 [![docs.rs](https://img.shields.io/docsrs/objshelf)](https://docs.rs/objshelf)
