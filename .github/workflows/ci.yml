@@ -18,11 +18,11 @@ jobs:
           components: clippy, rustfmt
       - uses: Swatinem/rust-cache@v2
       - run: cargo fmt --check
-      - run: cargo clippy -- -D warnings
+      - run: cargo clippy -- -D warnings -D missing_docs
         name: clippy (host)
-      - run: cargo clippy --all-targets --features fs -- -D warnings
+      - run: cargo clippy --all-targets --features fs -- -D warnings -D missing_docs
         name: clippy (fs)
-      - run: cargo clippy --target thumbv7em-none-eabihf -- -D warnings
+      - run: cargo clippy --target thumbv7em-none-eabihf -- -D warnings -D missing_docs
         name: clippy (no_std)
       - run: cargo test
         name: test (host)
@@ -50,7 +50,7 @@ jobs:
         with:
           workspaces: examples/rtic_nor
       - run: cargo fmt --check
-      - run: cargo clippy --release -- -D warnings
+      - run: cargo clippy --release -- -D warnings -D missing_docs
         name: clippy
       - run: cargo build --release
         name: build
